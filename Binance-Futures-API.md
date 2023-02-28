@@ -21,12 +21,40 @@ You can customize this request URL to retrieve Kline/Candlestick data for differ
 Here's an example Python script that uses the requests library to send a request to the Binance API and print out the Kline/Candlestick data:
 
 <!-- insert image to here -->
-![code](https://user-images.githubusercontent.com/57816597/221837768-7179d823-fa7c-45ee-b63c-99b336522b53.png)
+<!-- ![code](https://user-images.githubusercontent.com/57816597/221837768-7179d823-fa7c-45ee-b63c-99b336522b53.png) -->
+```
+import requests
+import json
 
+url = "https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1m"
+response = requests.get(url)
+klines = response.json()
+
+print(klines) 
+
+```
 
 This script sends a request to the Binance API and retrieves Kline/Candlestick data for the BTC/USDT trading pair with a 1-minute interval. It then prints out each Kline/Candlestick object in the response.
-<!-- insert response here-->
-![image](https://user-images.githubusercontent.com/57816597/221838341-5763a5f5-a4a1-4367-9877-f92fef89008c.png)
+
+```
+[
+  [
+    1499040000000,      // Kline open time
+    "0.01634790",       // Open price
+    "0.80000000",       // High price
+    "0.01575800",       // Low price
+    "0.01577100",       // Close price
+    "148976.11427815",  // Volume
+    1499644799999,      // Kline Close time
+    "2434.19055334",    // Quote asset volume
+    308,                // Number of trades
+    "1756.87402397",    // Taker buy base asset volume
+    "28.46694368",      // Taker buy quote asset volume
+    "0"                 // Unused field, ignore.
+  ]
+]
+
+```
 
 
 
