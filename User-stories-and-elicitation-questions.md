@@ -5,7 +5,6 @@
 My father was born and lived his early adulthood in USSR. He remembers the collapse of the Soviet Union and the subsequent removal of the Lenin statue from the center of Baku. It was a significant moment in the history of Azerbaijan for many. While the statue had long stood as a symbol of communist ideology and leadership, the changing political climate meant it became a contentious issue. For the general public, its removal was a welcome change and a tangible symbol of the changes taking place in society. While some felt a deep connection to the statue and saw its removal as a loss, it was a necessary step toward progress for others. Looking back, my father remembers this time as a moment of change, growth, and transition for Azerbaijan.
 
 
-***
 ### Elicitation Questions:
 * What is your preferred method of sharing memories (e.g., email, social media, messaging)?
 * How important is it for you to be able to access your memories from multiple devices (e.g., phone, tablet, computer)?
@@ -19,5 +18,17 @@ My father was born and lived his early adulthood in USSR. He remembers the colla
 * Would you like to be able to track the location or time of when a memory was created or shared?
 * How important is it for you to have access to analytics or insights related to your shared memories?
 
+
+
+## Draft Requirements
+* The app should allow users to edit or modify memories after they have been shared.
+* The app should provide a user-friendly interface for viewing and interacting with shared memories.
+* The app should support other file formats for shared memories, such as photos and text.
+* The app should have a feature to allow users to give feedback on shared memories, such as liking or commenting.
+* The app should have a feature to allow users to add other users, such as friends or family members, to share memories.
+* The app should support collaboration features, such as allowing multiple users to contribute to a shared memory.
+* The app should allow users to track the time of when a memory was created or shared.
+* The app should provide search functionality to help users find specific memories.
+* The app should provide options for setting permissions or access levels for individual memories.
 
 
