@@ -65,7 +65,6 @@
 1.  The memory page should open when the user clicks on other people's memory.
 1.  The app should have the landing, main, profile, search, and new post pages.
 1.  The users shall be able to add tags to the memories.
-1.  The users shall be able to
 1.  The users shall be able to filter the stories.
 1.  The users shall be able to filter by title.
 1.  The users shall be able to filter by username.
