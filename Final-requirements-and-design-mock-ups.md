@@ -45,8 +45,7 @@
 <img src="https://user-images.githubusercontent.com/57816597/225021511-07413569-d27c-4e61-b388-2cf7e6dda742.png" width="50%" height="50%">
 
 ## Final requirements
-1.  The app should work on a web browser.
-1.  The app should be reliable and available to users at all times.
+
 1.  The app should allow users to upload and share memories accurately without data loss or corruption.
 1.  The app should provide accurate search results based on user queries.
 1.  The app should allow users to search for memories by various criteria, such as keywords, location, and tags.
