@@ -50,7 +50,7 @@
 1.  The home page shall display four user stories.
 1.  The password should be at least eight characters.
 1.  The users shall be able to change the user password.
-1.  The app should have to recover password functionality.
+1.  The app should provide recover password functionality in the login page.
 1.  The app should provide search functionality to help users find specific memories.
 1.  The app should allow users to edit or modify memories after they have been shared.
 1.  The app should support other file formats for shared memories, such as photos and text.
