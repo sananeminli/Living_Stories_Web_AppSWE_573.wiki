@@ -45,9 +45,13 @@
 <img src="https://user-images.githubusercontent.com/57816597/225021511-07413569-d27c-4e61-b388-2cf7e6dda742.png" width="50%" height="50%">
 
 ## Final requirements
-
+1.  The users shall be able to see all user memories shared by other users in the home page.
+1.  The users shall be able to see all user memories shared by followed users in the home page.
+1.  The home page shall display four user stories.
+1.  The password should be at least eight characters.
+1.  The users shall be able to change the user password.
+1.  The app should have to recover password functionality.
 1.  The app should provide search functionality to help users find specific memories.
-1.  The app should allow users to search for memories by various criteria, such as keywords, geolocation, and tags.
 1.  The app should allow users to edit or modify memories after they have been shared.
 1.  The app should support other file formats for shared memories, such as photos and text.
 1.  The app should have a feature to allow users to give feedback on shared memories, such as liking or commenting.
@@ -60,6 +64,7 @@
 1.  The app should allow users to add date data to their memories, such as when that memory happened.
 1.  The memory page should open when the user clicks on other people's memory.
 1.  The app should have the landing, main, profile, search, and new post pages.
+1.  The app should allow users to search for memories by various criteria, such as keywords, geolocation, and tags.
 1.  The users shall be able to add tags to the memories.
 1.  The users shall be able to filter the stories.
 1.  The users shall be able to filter by title.
@@ -68,12 +73,8 @@
 1.  The users shall be able to filter by location.
 1.  The users shall be able to filter by the start date.
 1.  The users shall be able to filter by the end date.
-1.  The users shall be able to see all user memories shared by other users.
-1.  The users shall be able to see all user memories shared by followed users.
-1.  The home page shall display four user stories.
-1.  The password should be at least eight characters.
-1.  The users shall be able to change the user password.
-1.  The app should have to recover password functionality.
+
+
 
 
 
