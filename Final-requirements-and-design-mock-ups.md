@@ -51,7 +51,6 @@
 1.  The app should allow users to search for memories by various criteria, such as keywords, location, and tags.
 1.  The app should have a feature for users to comment and react to other users' memories.
 1.  The app should allow users to edit or modify memories after they have been shared.
-1.  The app should provide a user-friendly interface for viewing and interacting with shared memories.
 1.  The app should support other file formats for shared memories, such as photos and text.
 1.  The app should have a feature to allow users to give feedback on shared memories, such as liking or commenting.
 1.  The app should have a feature to allow users to follow other users, such as friends or family members, to share memories.
