@@ -46,7 +46,7 @@
 
 ## Final requirements
 
-1.  The app should allow users to upload and share memories accurately without data loss or corruption.
+
 1.  The app should provide accurate search results based on user queries.
 1.  The app should allow users to search for memories by various criteria, such as keywords, location, and tags.
 1.  The app should have a feature for users to comment and react to other users' memories.
