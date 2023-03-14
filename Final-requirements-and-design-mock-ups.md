@@ -58,6 +58,7 @@
 1.  The app should have a feature to allow users to follow other users, such as friends or family members, to share memories.
 1.  The app should allow users to track when a memory post was created or shared.
 1.  The app should provide options for saving memories as a draft.
+1.  The app should have a function for deleting the story. 
 1.  The app should have a function for deleting the user account. 
 1.  The app should have a function for editing the account's username, photo, and bio. 
 1.  The app should allow users to add location data to their memories, such as where the memory was created by the user.
